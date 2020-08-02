@@ -4,3 +4,5 @@ List of feature ideas for the future:
 * Theme customization
 * Private game creation
 * Track statistics (e.g. game duration, fastest solves, etc)
+* Link to old game
+* Fix mobile/screen responsiveness
